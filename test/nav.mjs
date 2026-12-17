@@ -183,7 +183,8 @@ for (const [name, launcher] of ENGINES) {
     ok('the search term goes into the URL', p.url().includes('q=table'), p.url());
     ok('a clear control appears', await p.locator('#qx').isVisible());
     const shown = await p.evaluate(() => [...document.querySelectorAll('.tile')].filter((t) => !t.hidden).length);
-    ok('the filter actually narrows the grid', shown > 0 && shown < 70, `${shown} of 70`);
+    const tiles = await p.locator('.tile').count();
+    ok('the filter actually narrows the grid', shown > 0 && shown < tiles, `${shown} of ${tiles}`);
 
     const nextSlug = await p.evaluate(() =>
       document.querySelector('.tile:not([hidden]) a.tile__in')?.getAttribute('href'));
@@ -196,7 +197,11 @@ for (const [name, launcher] of ENGINES) {
 
     await p.click('#qx');
     await p.waitForTimeout(600);
-    ok('clear empties the filter', (await p.evaluate(() => [...document.querySelectorAll('.tile')].filter((t) => !t.hidden).length)) === 70);
+    /* Count the tiles rather than naming a number: the library grows every week. */
+    ok('clear empties the filter', await p.evaluate(() => {
+      const all = [...document.querySelectorAll('.tile')];
+      return all.length > 0 && all.every((t) => !t.hidden);
+    }));
     ok('clear empties the URL', !p.url().includes('q='), p.url());
 
     // ---- an anchor jump has to clear the sticky masthead ----

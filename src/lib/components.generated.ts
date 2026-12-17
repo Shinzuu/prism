@@ -8,7 +8,6 @@ import C_bertin_matrix from '../../components-src/bertin-matrix/Component.tsx';
 import C_bidi_comment_card from '../../components-src/bidi-comment-card/Component.tsx';
 import C_bullet_chart from '../../components-src/bullet-chart/Component.tsx';
 import C_challenge_response_checklist from '../../components-src/challenge-response-checklist/Component.tsx';
-import C_code_input from '../../components-src/code-input/Component.tsx';
 import C_collation_sort_table from '../../components-src/collation-sort-table/Component.tsx';
 import C_column_resizer from '../../components-src/column-resizer/Component.tsx';
 import C_command_button from '../../components-src/command-button/Component.tsx';
@@ -23,6 +22,7 @@ import C_duration_field from '../../components-src/duration-field/Component.tsx'
 import C_endless_ledger from '../../components-src/endless-ledger/Component.tsx';
 import C_fold_reveal_section from '../../components-src/fold-reveal-section/Component.tsx';
 import C_forced_colors_chart from '../../components-src/forced-colors-chart/Component.tsx';
+import C_freshness_card from '../../components-src/freshness-card/Component.tsx';
 import C_grapheme_budget_field from '../../components-src/grapheme-budget-field/Component.tsx';
 import C_heatmap_calendar from '../../components-src/heatmap-calendar/Component.tsx';
 import C_highlight_search from '../../components-src/highlight-search/Component.tsx';
@@ -33,9 +33,11 @@ import C_infinite_drag_field from '../../components-src/infinite-drag-field/Comp
 import C_localized_progress_loader from '../../components-src/localized-progress-loader/Component.tsx';
 import C_magic_plus_drag from '../../components-src/magic-plus-drag/Component.tsx';
 import C_marching_ants from '../../components-src/marching-ants/Component.tsx';
+import C_mention_field from '../../components-src/mention-field/Component.tsx';
 import C_multiscript_text_column from '../../components-src/multiscript-text-column/Component.tsx';
 import C_odometer_stat from '../../components-src/odometer-stat/Component.tsx';
 import C_oklch_picker from '../../components-src/oklch-picker/Component.tsx';
+import C_onboarding_step_walk from '../../components-src/onboarding-step-walk/Component.tsx';
 import C_optimistic_row from '../../components-src/optimistic-row/Component.tsx';
 import C_origin_morph_dialog from '../../components-src/origin-morph-dialog/Component.tsx';
 import C_outlier_heatmap from '../../components-src/outlier-heatmap/Component.tsx';
@@ -53,6 +55,7 @@ import C_ridgeline_plot from '../../components-src/ridgeline-plot/Component.tsx'
 import C_safe_triangle_hover from '../../components-src/safe-triangle-hover/Component.tsx';
 import C_scroll_condense_wordmark from '../../components-src/scroll-condense-wordmark/Component.tsx';
 import C_scroll_filmstrip from '../../components-src/scroll-filmstrip/Component.tsx';
+import C_sectioned_demo_form from '../../components-src/sectioned-demo-form/Component.tsx';
 import C_segment_nav from '../../components-src/segment-nav/Component.tsx';
 import C_segmented_cache_bar from '../../components-src/segmented-cache-bar/Component.tsx';
 import C_shared_field_steps from '../../components-src/shared-field-steps/Component.tsx';
@@ -64,7 +67,6 @@ import C_snap_guide_canvas from '../../components-src/snap-guide-canvas/Componen
 import C_sort_morph_table from '../../components-src/sort-morph-table/Component.tsx';
 import C_sparkline_table from '../../components-src/sparkline-table/Component.tsx';
 import C_spatial_grid_nav from '../../components-src/spatial-grid-nav/Component.tsx';
-import C_spotlight_card from '../../components-src/spotlight-card/Component.tsx';
 import C_spreadsheet_grid from '../../components-src/spreadsheet-grid/Component.tsx';
 import C_staged_pipeline from '../../components-src/staged-pipeline/Component.tsx';
 import C_switch_scanning_menu from '../../components-src/switch-scanning-menu/Component.tsx';
@@ -80,7 +82,6 @@ export const components: Record<string, ComponentType> = {
   "bidi-comment-card": C_bidi_comment_card,
   "bullet-chart": C_bullet_chart,
   "challenge-response-checklist": C_challenge_response_checklist,
-  "code-input": C_code_input,
   "collation-sort-table": C_collation_sort_table,
   "column-resizer": C_column_resizer,
   "command-button": C_command_button,
@@ -95,6 +96,7 @@ export const components: Record<string, ComponentType> = {
   "endless-ledger": C_endless_ledger,
   "fold-reveal-section": C_fold_reveal_section,
   "forced-colors-chart": C_forced_colors_chart,
+  "freshness-card": C_freshness_card,
   "grapheme-budget-field": C_grapheme_budget_field,
   "heatmap-calendar": C_heatmap_calendar,
   "highlight-search": C_highlight_search,
@@ -105,9 +107,11 @@ export const components: Record<string, ComponentType> = {
   "localized-progress-loader": C_localized_progress_loader,
   "magic-plus-drag": C_magic_plus_drag,
   "marching-ants": C_marching_ants,
+  "mention-field": C_mention_field,
   "multiscript-text-column": C_multiscript_text_column,
   "odometer-stat": C_odometer_stat,
   "oklch-picker": C_oklch_picker,
+  "onboarding-step-walk": C_onboarding_step_walk,
   "optimistic-row": C_optimistic_row,
   "origin-morph-dialog": C_origin_morph_dialog,
   "outlier-heatmap": C_outlier_heatmap,
@@ -125,6 +129,7 @@ export const components: Record<string, ComponentType> = {
   "safe-triangle-hover": C_safe_triangle_hover,
   "scroll-condense-wordmark": C_scroll_condense_wordmark,
   "scroll-filmstrip": C_scroll_filmstrip,
+  "sectioned-demo-form": C_sectioned_demo_form,
   "segment-nav": C_segment_nav,
   "segmented-cache-bar": C_segmented_cache_bar,
   "shared-field-steps": C_shared_field_steps,
@@ -136,7 +141,6 @@ export const components: Record<string, ComponentType> = {
   "sort-morph-table": C_sort_morph_table,
   "sparkline-table": C_sparkline_table,
   "spatial-grid-nav": C_spatial_grid_nav,
-  "spotlight-card": C_spotlight_card,
   "spreadsheet-grid": C_spreadsheet_grid,
   "staged-pipeline": C_staged_pipeline,
   "switch-scanning-menu": C_switch_scanning_menu,
